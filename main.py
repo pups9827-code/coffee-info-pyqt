@@ -2,8 +2,8 @@ import sqlite3
 import sys
 from pathlib import Path
 
-from PyQt5 import uic
-from PyQt5.QtWidgets import QApplication, QMainWindow, QMessageBox, QTableWidgetItem
+from PyQt6 import uic
+from PyQt6.QtWidgets import QApplication, QMainWindow, QMessageBox, QTableWidgetItem
 
 
 class CoffeeWindow(QMainWindow):
@@ -35,4 +35,4 @@ if __name__ == '__main__':
     app = QApplication(sys.argv)
     window = CoffeeWindow()
     window.show()
-    sys.exit(app.exec_())
+    sys.exit(app.exec())
